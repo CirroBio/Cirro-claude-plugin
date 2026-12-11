@@ -4,7 +4,7 @@
 
 You need:
 
-- **A Cirro account**, and the address you sign in to Cirro at, such as `app.cirro.bio`
+- **A Cirro account**, and the address you sign in to Cirro at, such as `<app>.cirro.bio`
   or your institution's own. Each Cirro site is a *tenant*, and its address is the
   *hostname* Claude will ask for.
 - **[Claude Code](https://claude.com/claude-code)**, signed in, on **macOS or Linux**.
@@ -48,7 +48,7 @@ it. It takes up to two minutes the first time, and nothing runs it for you.
 In Claude Code, run the sign-in skill with the hostname you sign in to Cirro at:
 
 ```
-/cirro:cirro-session app.cirro.bio
+/cirro:cirro-session <app>.cirro.bio
 ```
 
 Pasting the address from your browser's address bar works too, since only the hostname

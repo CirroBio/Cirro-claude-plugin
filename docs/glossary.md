@@ -1,9 +1,9 @@
 # Glossary
 
-**Tenant.** Your organization's Cirro site, such as `app.cirro.bio`. The Cirro
+**Tenant.** Your organization's Cirro site, such as `<app>.cirro.bio`. The Cirro
 documentation also calls it an organization or a Cirro instance.
 
-**Hostname.** A tenant's address without `https://`, such as `app.cirro.bio`. Claude
+**Hostname.** A tenant's address without `https://`, such as `<app>.cirro.bio`. Claude
 asks for it when you sign in.
 
 **Login folder (`.cirro/`).** Holds your sign-in to one tenant, a cache, plans waiting
