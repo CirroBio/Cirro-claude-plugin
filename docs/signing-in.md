@@ -1,7 +1,7 @@
 # Signing in
 
 You sign in with `/cirro:cirro-session` and your hostname, such as
-`/cirro:cirro-session app.cirro.bio`, or by asking Claude to connect to Cirro;
+`/cirro:cirro-session <app>.cirro.bio`, or by asking Claude to connect to Cirro;
 [Getting started](getting-started.md) walks through the first time. This page covers
 what happens after that.
 
@@ -39,7 +39,7 @@ login answers.
 
 If you are signed in to two tenants and the directory you are working in has no login
 of its own, Claude does not guess: it names both and asks which you mean. Tell it
-(*"use app.cirro.bio"*), or remove the login you no longer need.
+(*"use `<app>.cirro.bio`"*), or remove the login you no longer need.
 
 To see every tenant you are signed in to, ask Claude *"Which Cirro tenants am I signed
 in to?"* It lists each one, where its folder is, whether it still holds a credential,

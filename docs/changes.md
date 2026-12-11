@@ -15,7 +15,7 @@ is flagged as a warning in the plan.
 deletion, for example, looks like this:
 
 ```
-Cirro app.cirro.bio as you@example.org
+Cirro <app>.cirro.bio as you@example.org
 Operation: delete_dataset  (risk: cirro_destructive)
 
 DELETE dataset RNAseq_batch31 (ds_9e41c0b7) from Immuno-Oncology Core (proj_8a2c).

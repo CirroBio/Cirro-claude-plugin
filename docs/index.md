@@ -160,7 +160,7 @@ that deletes always asks.
 
 ## What you need
 
-- A Cirro account, and the address you sign in to Cirro at, such as `app.cirro.bio`.
+- A Cirro account, and the address you sign in to Cirro at, such as `<app>.cirro.bio`.
 - [Claude Code](https://claude.com/claude-code) on macOS or Linux, in a
   terminal or the desktop app.
 - [`uv`](https://docs.astral.sh/uv/), which the plugin uses to build its own copy of
